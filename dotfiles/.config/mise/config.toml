@@ -61,7 +61,7 @@ zoxide = "latest"
 "brew:docker-compose" = "latest"
 "brew:eslint" = "latest"
 "brew:fish" = "latest"
-"brew:gh" = "latest"
+
 "brew:git" = "latest"
 "brew:git-flow" = "latest"
 "brew:gnu-tar" = "latest"
@@ -81,7 +81,7 @@ zoxide = "latest"
 "brew:tree" = "latest"
 "brew:watch" = "latest"
 "brew:wget" = "latest"
-"brew:worktrunk" = "latest"                  # https://worktrunk.dev, worktree management
+
 "brew:xz" = "latest"
 "brew:yaml-language-server" = "latest"
 

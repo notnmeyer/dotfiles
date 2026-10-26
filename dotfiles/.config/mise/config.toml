@@ -32,7 +32,6 @@ lima = "latest"
 lua-language-server = "latest"
 neovim = "latest"
 node = "latest"
-ollama = "latest"
 pi = {  version = "latest", minimum_release_age = "0s" }
 ripgrep = "latest"
 shellcheck = "latest"

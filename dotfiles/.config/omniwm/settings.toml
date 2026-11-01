@@ -1023,7 +1023,7 @@ binding = "Unassigned"
 id = "rescueOffscreenWindows"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "Hyper+Shift+F"
 id = "toggleFocusedWindowFloating"
 
 [[hotkeys]]

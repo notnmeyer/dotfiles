@@ -3,6 +3,9 @@ experimental = true
 # absolute so [dotfiles] sources resolve regardless of where the symlinked config lives
 dotfiles.root = "~/code/dotfiles/dotfiles"
 
+[settings.self_update]
+auto = true
+
 [tools]
 amazon-ecr-credential-helper = "latest"
 aws-cli = "latest"

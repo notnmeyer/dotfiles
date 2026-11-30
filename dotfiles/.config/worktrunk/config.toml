@@ -2,3 +2,8 @@
 command = '''
   MAX_THINKING_TOKENS=0 claude -p --no-session-persistence --model=haiku --tools='' --safe-mode --setting-sources='user' --system-prompt=''
 '''
+template-append = """
+- Write the message as a single lowercase line in the imperative mood, for example: add vet task and tag vet, test, vuln as "ci"
+- Do not capitalize the first word. Keep identifiers such as env var names as written.
+- Do not write a body, bullet list, trailer, or Co-Authored-By line.
+"""

@@ -116,6 +116,8 @@ run = 'brew bundle install --upgrade --file="$HOME/code/dotfiles/homebrew/$MISE_
 "~/.config/helix" = { mode = "symlink-each" }
 "~/.config/karabiner" = {}
 "~/.config/omniwm/settings.toml" = {}
+"~/.config/omniwm/shell/shell.toml" = {}
+"~/.config/omniwm/shell/themes" = {}
 "~/.config/starship.toml" = {}
 "~/.config/worktrunk" = { mode = "symlink-each" }
 "~/.config/zellij/config.kdl" = {}

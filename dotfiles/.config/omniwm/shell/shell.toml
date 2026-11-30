@@ -1,0 +1,35 @@
+
+[profiles]
+
+[profiles.default]
+center = []
+leading = ["apple-menu", "app-menu", "omniwm", "workspaces", "scratchpads"]
+scheme = "neutral"
+theme = "everforest"
+trailing = ["media", "control-center", "system-stats", "notifications", "clock"]
+
+[profiles.default.island]
+displays = "all"
+fullscreen = "hide"
+height = 200.0
+
+[profiles.default.widgets]
+
+[profiles.default.widgets.workspaces]
+compact = true
+indicator = "underline"
+occupiedBackground = false
+
+[profiles.default.workspaceBar]
+backgroundOpacity = 0.0
+fullWidth = true
+hideEmptyWorkspaces = true
+notificationBadges = "dot"
+position = "overlappingMenuBar"
+showAccentHighlights = true
+showFloatingWindows = true
+showItemBackgrounds = false
+showLabels = true
+solidBlackBackground = false
+systemStatsButton = true
+transparentBackground = true

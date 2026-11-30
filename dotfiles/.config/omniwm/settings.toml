@@ -75,7 +75,7 @@ size = 16.0
 bottom = 16.0
 left = 16.0
 right = 16.0
-top = 0.0
+top = 48.0
 
 [general]
 animationSpeed = 1.0
@@ -144,7 +144,7 @@ alwaysCenterSingleColumn = false
 centerFocusedColumn = "always"
 containerPrimarySpanPresets = [0.3333333333333333, 0.5, 0.6666666666666666]
 defaultContainerPrimarySpan = 0.6666666666666666
-edgeGaps = true
+edgeGaps = false
 infiniteLoop = true
 moveWindowStacksIntoColumn = true
 overscrollVisibleStripPercent = 5
@@ -1223,7 +1223,7 @@ type = "main"
 
 [[workspaces]]
 id = "454CECD4-5E9D-4ED1-95D7-979D48817F5F"
-layoutType = "niri"
+layoutType = "dwindle"
 name = "2"
 
 [workspaces.monitorAssignment]

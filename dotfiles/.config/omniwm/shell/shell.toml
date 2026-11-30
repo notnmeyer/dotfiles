@@ -8,6 +8,9 @@ scheme = "neutral"
 theme = "everforest"
 trailing = ["media", "control-center", "system-stats", "notifications", "clock"]
 
+[profiles.default.hiddenBar]
+enabled = true
+
 [profiles.default.island]
 displays = "all"
 fullscreen = "hide"

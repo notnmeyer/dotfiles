@@ -75,7 +75,7 @@ size = 16.0
 bottom = 16.0
 left = 16.0
 right = 16.0
-top = 48.0
+top = 16.0
 
 [general]
 animationSpeed = 1.0
@@ -132,6 +132,12 @@ entries = []
 shell = "system"
 shellExecutable = ""
 terminal = "terminal"
+
+[[monitorGapOverrides]]
+id = "9822E013-BAC3-46C6-9467-7673FECC2BB9"
+monitorDisplayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230"
+monitorName = "Built-in Retina Display"
+outerGapTop = 48.0
 
 [mouseWarp]
 constrainToArrangement = false

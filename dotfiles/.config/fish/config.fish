@@ -39,13 +39,14 @@ for brew_path in /opt/homebrew/bin/brew /home/linuxbrew/.linuxbrew/bin/brew
     end
 end
 
-if type -q zoxide
-    zoxide init fish | source
-end
-
 if type -q mise
     mise activate fish | source
     # if mise is installed with fish, the completions should be lazy loaded automatically.
+end
+
+# mise installs zoxide, so this check must come after mise activation.
+if type -q zoxide
+    zoxide init fish | source
 end
 
 if type -q starship

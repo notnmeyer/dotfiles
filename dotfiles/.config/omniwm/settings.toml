@@ -133,12 +133,6 @@ shell = "system"
 shellExecutable = ""
 terminal = "terminal"
 
-[[monitorGapOverrides]]
-id = "9822E013-BAC3-46C6-9467-7673FECC2BB9"
-monitorDisplayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230"
-monitorName = "Built-in Retina Display"
-outerGapTop = 48.0
-
 [mouseWarp]
 constrainToArrangement = false
 enabled = true
@@ -1218,6 +1212,12 @@ id = "toggleShellWidget.system-stats"
 [[hotkeys]]
 binding = "Unassigned"
 id = "toggleShellWidget.workspaces"
+
+[[monitorGapOverrides]]
+id = "9822E013-BAC3-46C6-9467-7673FECC2BB9"
+monitorDisplayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230"
+monitorName = "Built-in Retina Display"
+outerGapTop = 48.0
 
 [[workspaces]]
 id = "AD36F001-C57E-41A5-AC1D-DF5249D007F0"
